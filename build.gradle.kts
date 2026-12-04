@@ -46,9 +46,9 @@ repositories {
 }
 
 val jsonSchemaValidatorVersion = "3.0.9"
-val nimbusdsVersion = "10.10"
+val nimbusdsVersion = "10.11"
 val bouncyCastleVersion = "1.87"
-val mockkVersion = "1.14.12"
+val mockkVersion = "1.14.13"
 val junitVersion = "6.1.3"
 val springdocVersion = "3.2.1"
 
