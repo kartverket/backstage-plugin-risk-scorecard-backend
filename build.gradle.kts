@@ -1,5 +1,5 @@
 plugins {
-    val kotlinPluginsVersion = "2.4.21"
+    val kotlinPluginsVersion = "2.5.0"
     kotlin("jvm") version kotlinPluginsVersion
     kotlin("plugin.spring") version kotlinPluginsVersion
     kotlin("plugin.serialization") version kotlinPluginsVersion
