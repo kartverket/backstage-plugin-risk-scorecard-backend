@@ -5,7 +5,7 @@ plugins {
     kotlin("plugin.serialization") version kotlinPluginsVersion
     id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
-    id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
 }
 
 ktlint {
@@ -46,7 +46,7 @@ repositories {
 }
 
 val jsonSchemaValidatorVersion = "3.0.9"
-val nimbusdsVersion = "10.11"
+val nimbusdsVersion = "10.11.1"
 val bouncyCastleVersion = "1.87"
 val mockkVersion = "1.14.13"
 val junitVersion = "6.1.3"
