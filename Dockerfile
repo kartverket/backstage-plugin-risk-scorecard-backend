@@ -3,7 +3,7 @@
 ARG SOPS_VERSION_ARG=3.13.3
 
 # Build stage for Java app
-FROM dhi.io/eclipse-temurin:25-jdk-alpine3.24-dev@sha256:1431fa00d920f25aed3d4c907880bf99aed4b0d2d5004fe014d97ff31a54bd62 AS build
+FROM dhi.io/eclipse-temurin:25-jdk-alpine3.24-dev@sha256:4bd24844c2c34ee785464335e1ec6ca97ba09dd4881ecf90f80ab1c6ab7bdfc7 AS build
 WORKDIR /workspace
 COPY . .
 
@@ -11,7 +11,7 @@ RUN --mount=type=cache,target=/root/.gradle \
     ./gradlew build -x test
 
 ### Build SOPS from source ###
-FROM --platform=$BUILDPLATFORM golang:1.27.4 AS go_build
+FROM --platform=$BUILDPLATFORM golang:1.27.5 AS go_build
 ARG TARGETOS
 ARG TARGETARCH
 ARG SOPS_VERSION_ARG
