@@ -3,7 +3,7 @@
 ARG SOPS_VERSION_ARG=3.13.3
 
 # Build stage for Java app
-FROM dhi.io/eclipse-temurin:25-jdk-alpine3.24-dev@sha256:4bd24844c2c34ee785464335e1ec6ca97ba09dd4881ecf90f80ab1c6ab7bdfc7 AS build
+FROM dhi.io/eclipse-temurin:25-jdk-alpine3.24-dev@sha256:62f1dc21b94a9d1fa22a697726f0e3d36ee5a0321ebf742e2529fd3744d5baa8 AS build
 WORKDIR /workspace
 COPY . .
 
